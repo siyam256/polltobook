@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+fpdf2==2.7.9
+uharfbuzz==0.37.3
+python-docx
